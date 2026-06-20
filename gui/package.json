@@ -1,7 +1,7 @@
 {
   "name": "pfe-gui",
   "version": "1.0.0",
-  "description": "Web GUI for Parallel File Encryptor",
+  "description": "Parallel Encryptor",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
