@@ -1,4 +1,4 @@
-# ⚡ Parallel Encryptor (Version 3)
+# ⚡ Parallel Encryptor
 
 A high-performance concurrent file encryption, compression, and profiling system built in C++20. The suite features polymorphic cryptographic engines, multi-stream compression pipelines, concurrent task scheduling, SQLite-backed profiling, and a premium glassmorphic systems dashboard.
 
