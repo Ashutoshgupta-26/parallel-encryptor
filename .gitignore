@@ -1,0 +1,39 @@
+# C++ Build outputs
+/build/
+/build-strict/
+*.exe
+*.o
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.pdb
+
+# Databases and Local Run logs
+/logs/
+/benchmarks/*.pfe
+/benchmarks/*.csv
+*.pfe
+benchmarks.db
+benchmarks.db-journal
+
+# Node.js GUI Dependencies & Logs
+gui/node_modules/
+gui/npm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# IDEs and OS-specific files
+.vscode/
+.vs/
+.idea/
+*.suo
+*.user
+*.ncb
+*.sdf
+*.opensdf
+Thumbs.db
+.DS_Store
